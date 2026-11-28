@@ -19,7 +19,8 @@ def verify(rebuild,only,start=0,stop=None):
     if rebuild:
         fresh=search(15,50000,min_three=13)
         fresh['minimum_three_exponent']=13
-        assert fresh==seed
+        # JSON object keys are strings; search uses integer prime bases internally.
+        assert json.loads(json.dumps(fresh))==seed
     stats=Counter()
     forced=Counter()
     general=Counter()
