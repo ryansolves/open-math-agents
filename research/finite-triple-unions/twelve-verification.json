@@ -1,0 +1,328 @@
+{
+  "vertices": 12,
+  "maximum": 58,
+  "forcing_threshold": 59,
+  "witness": [
+    7,
+    11,
+    19,
+    35,
+    67,
+    131,
+    259,
+    515,
+    1027,
+    2051,
+    13,
+    21,
+    37,
+    69,
+    133,
+    261,
+    517,
+    1029,
+    2053,
+    25,
+    41,
+    73,
+    137,
+    265,
+    521,
+    1033,
+    2057,
+    49,
+    81,
+    145,
+    273,
+    529,
+    1041,
+    2065,
+    97,
+    161,
+    289,
+    545,
+    1057,
+    2081,
+    193,
+    321,
+    577,
+    1089,
+    2113,
+    385,
+    641,
+    1153,
+    2177,
+    769,
+    1281,
+    2305,
+    1537,
+    2561,
+    3073,
+    14,
+    112,
+    896
+  ],
+  "distinct_unions": 87,
+  "saturated_extension": {
+    "extra": 10,
+    "total": 58,
+    "witness": [
+      3584,
+      2561,
+      2305,
+      2177,
+      2113,
+      2081,
+      2065,
+      2057,
+      2053,
+      2051
+    ],
+    "nodes": 11
+  },
+  "small_searches": [
+    {
+      "vertices": 10,
+      "size": 36,
+      "first": 11,
+      "last": 29,
+      "log": [
+        "n=10 threshold=36 catalog=274668 search_nodes=1742625 high_phase=True",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "degree 21: 21933",
+        "degree 22: 15615",
+        "degree 23: 10120",
+        "degree 24: 5995",
+        "degree 25: 3252",
+        "degree 26: 1637",
+        "degree 27: 771",
+        "degree 28: 345",
+        "degree 29: 148",
+        "EXCLUDED"
+      ],
+      "verified_classes": 271551,
+      "nodes": 1742625
+    },
+    {
+      "vertices": 10,
+      "size": 35,
+      "first": 11,
+      "last": 21,
+      "log": [
+        "n=10 threshold=35 catalog=274668 search_nodes=3046645 high_phase=True",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "degree 21: 21933",
+        "EXCLUDED"
+      ],
+      "verified_classes": 233668,
+      "nodes": 3046645
+    },
+    {
+      "vertices": 10,
+      "size": 35,
+      "first": 11,
+      "last": 27,
+      "log": [
+        "n=10 threshold=35 catalog=274668 search_nodes=3550568 high_phase=True",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "degree 21: 21933",
+        "degree 22: 15615",
+        "degree 23: 10120",
+        "degree 24: 5995",
+        "degree 25: 3252",
+        "degree 26: 1637",
+        "degree 27: 771",
+        "EXCLUDED"
+      ],
+      "verified_classes": 271058,
+      "nodes": 3550568
+    },
+    {
+      "vertices": 10,
+      "size": 34,
+      "first": 11,
+      "last": 18,
+      "log": [
+        "n=10 threshold=34 catalog=274668 search_nodes=5485301 high_phase=True",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "EXCLUDED"
+      ],
+      "verified_classes": 151345,
+      "nodes": 5485301
+    },
+    {
+      "vertices": 10,
+      "size": 34,
+      "first": 11,
+      "last": 23,
+      "log": [
+        "n=10 threshold=34 catalog=274668 search_nodes=7530617 high_phase=True",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "degree 21: 21933",
+        "degree 22: 15615",
+        "degree 23: 10120",
+        "EXCLUDED"
+      ],
+      "verified_classes": 259403,
+      "nodes": 7530617
+    },
+    {
+      "vertices": 10,
+      "size": 33,
+      "first": 10,
+      "last": 15,
+      "log": [
+        "n=10 threshold=33 catalog=274668 search_nodes=24248731 high_phase=True",
+        "degree 10: 1637",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "EXCLUDED"
+      ],
+      "verified_classes": 58552,
+      "nodes": 24248731
+    },
+    {
+      "vertices": 11,
+      "size": 47,
+      "first": 30,
+      "last": 37,
+      "log": [
+        "n=11 threshold=47 catalog=12005168 search_nodes=1193865 high_phase=True",
+        "degree 30: 136433",
+        "degree 31: 71318",
+        "degree 32: 34663",
+        "degree 33: 15772",
+        "degree 34: 6759",
+        "degree 35: 2769",
+        "degree 36: 1103",
+        "degree 37: 428",
+        "EXCLUDED"
+      ],
+      "verified_classes": 269245,
+      "nodes": 1193865
+    },
+    {
+      "vertices": 11,
+      "size": 46,
+      "first": 28,
+      "last": 34,
+      "log": [
+        "n=11 threshold=46 catalog=12005168 search_nodes=5375006 high_phase=True",
+        "degree 28: 395166",
+        "degree 29: 241577",
+        "degree 30: 136433",
+        "degree 31: 71318",
+        "degree 32: 34663",
+        "degree 33: 15772",
+        "degree 34: 6759",
+        "EXCLUDED"
+      ],
+      "verified_classes": 901688,
+      "nodes": 5375006
+    }
+  ],
+  "eleven_vertex_bounds": [
+    {
+      "excluded": 47,
+      "cap": 37,
+      "steps": [
+        {
+          "max_degree": 29,
+          "deletion_upper": 35,
+          "minimum_degree": 12
+        },
+        {
+          "max_degree": 21,
+          "deletion_upper": 33,
+          "minimum_degree": 14
+        }
+      ]
+    },
+    {
+      "excluded": 46,
+      "cap": 34,
+      "steps": [
+        {
+          "max_degree": 27,
+          "deletion_upper": 34,
+          "minimum_degree": 12
+        },
+        {
+          "max_degree": 18,
+          "deletion_upper": 33,
+          "minimum_degree": 13
+        }
+      ]
+    },
+    {
+      "excluded": 45,
+      "cap": 23,
+      "steps": [
+        {
+          "max_degree": 23,
+          "deletion_upper": 33,
+          "minimum_degree": 12
+        },
+        {
+          "max_degree": 15,
+          "deletion_upper": 32,
+          "minimum_degree": 13
+        }
+      ]
+    }
+  ],
+  "degree_profile_exclusions": {
+    "incident link cannot have enough endpoints": 45,
+    "some deletion exceeds its degree-capped bound": 7431
+  },
+  "graph_hashes": {
+    "graph9.g6": "839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123",
+    "graph10.g6.gz": "a16f47a95e3e174f4b08042fec95dce8b67712b0e465b5097ffd9334dde2faf8"
+  }
+}

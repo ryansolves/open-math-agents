@@ -65,7 +65,7 @@ def audit(n):
     lo=threshold-previous;hi=3*threshold//n
     total=v*(v-1)//2
     candidates=set(range(lo,hi+1))
-    if n==11:candidates.update(range(34,total+1))
+    if n==11:candidates.update(range(28,total+1))
     shape_cut,shape_cap={7:(10,13),8:(14,18),9:(20,24),10:(26,31),11:(30,39)}[n]
     candidates.update(range(threshold-1-previous,3*(threshold-1)//n+1))
     candidates.update(range(shape_cut,shape_cap+1))
