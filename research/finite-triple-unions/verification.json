@@ -1,0 +1,500 @@
+{
+  "results": [
+    {
+      "vertices": 7,
+      "maximum": 17,
+      "forcing_threshold": 18,
+      "previous_bound": 11,
+      "catalog_sha256": "3e854c54447bbde07316b94338a0b39ddb7d2c094dd63fb8867df829fdcc8043",
+      "catalog_lines": 156,
+      "checked_by_degree": {
+        "7": 24
+      },
+      "search_nodes": 24,
+      "witness_masks": [
+        7,
+        11,
+        19,
+        35,
+        67,
+        13,
+        21,
+        37,
+        69,
+        25,
+        41,
+        73,
+        49,
+        81,
+        97,
+        14,
+        112
+      ],
+      "distinct_unions": 7,
+      "numerical_verifiers": [
+        "Python",
+        "C#"
+      ],
+      "wide_verifier": [
+        "n=7 threshold=18 catalog=156 search_nodes=24",
+        "degree 7: 24",
+        "EXCLUDED"
+      ],
+      "isomorphism_audit": {
+        "vertices": 7,
+        "link_vertices": 6,
+        "counts": {
+          "7": 24
+        },
+        "all_checked": {
+          "6": 21,
+          "7": 24,
+          "10": 15,
+          "11": 9,
+          "12": 5,
+          "13": 2
+        },
+        "total_classes": 24,
+        "verification": "Distinct canonical forms match the exact Burnside count at every eligible edge count."
+      }
+    },
+    {
+      "vertices": 8,
+      "maximum": 23,
+      "forcing_threshold": 24,
+      "previous_bound": 17,
+      "catalog_sha256": "5a878f1a46606da4733df250bf9a412d6ae0b3c73c2112e25d66ba00ae565b56",
+      "catalog_lines": 1044,
+      "checked_by_degree": {
+        "7": 65,
+        "8": 97,
+        "9": 131
+      },
+      "search_nodes": 490,
+      "witness_masks": [
+        7,
+        11,
+        19,
+        35,
+        67,
+        131,
+        13,
+        21,
+        37,
+        69,
+        133,
+        25,
+        41,
+        73,
+        137,
+        49,
+        81,
+        145,
+        97,
+        161,
+        193,
+        14,
+        112
+      ],
+      "distinct_unions": 13,
+      "numerical_verifiers": [
+        "Python",
+        "C#"
+      ],
+      "wide_verifier": [
+        "n=8 threshold=24 catalog=1044 search_nodes=618",
+        "degree 7: 65",
+        "degree 8: 97",
+        "degree 9: 131",
+        "EXCLUDED"
+      ],
+      "isomorphism_audit": {
+        "vertices": 8,
+        "link_vertices": 7,
+        "counts": {
+          "7": 65,
+          "8": 97,
+          "9": 131
+        },
+        "all_checked": {
+          "6": 41,
+          "7": 65,
+          "8": 97,
+          "9": 131,
+          "14": 65,
+          "15": 41,
+          "16": 21,
+          "17": 10,
+          "18": 5
+        },
+        "total_classes": 293,
+        "verification": "Distinct canonical forms match the exact Burnside count at every eligible edge count."
+      }
+    },
+    {
+      "vertices": 9,
+      "maximum": 30,
+      "forcing_threshold": 31,
+      "previous_bound": 23,
+      "catalog_sha256": "546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a",
+      "catalog_lines": 12346,
+      "checked_by_degree": {
+        "8": 221,
+        "9": 402,
+        "10": 663
+      },
+      "search_nodes": 14343,
+      "witness_masks": [
+        7,
+        11,
+        19,
+        35,
+        67,
+        131,
+        259,
+        13,
+        21,
+        37,
+        69,
+        133,
+        261,
+        25,
+        41,
+        73,
+        137,
+        265,
+        49,
+        81,
+        145,
+        273,
+        97,
+        161,
+        289,
+        193,
+        321,
+        385,
+        14,
+        112
+      ],
+      "distinct_unions": 21,
+      "numerical_verifiers": [
+        "Python",
+        "C#"
+      ],
+      "wide_verifier": [
+        "n=9 threshold=31 catalog=12346 search_nodes=34322",
+        "degree 8: 221",
+        "degree 9: 402",
+        "degree 10: 663",
+        "EXCLUDED"
+      ],
+      "isomorphism_audit": {
+        "vertices": 9,
+        "link_vertices": 8,
+        "counts": {
+          "8": 221,
+          "9": 402,
+          "10": 663
+        },
+        "all_checked": {
+          "7": 115,
+          "8": 221,
+          "9": 402,
+          "10": 663,
+          "20": 221,
+          "21": 115,
+          "22": 56,
+          "23": 24,
+          "24": 11
+        },
+        "total_classes": 1286,
+        "verification": "Distinct canonical forms match the exact Burnside count at every eligible edge count."
+      }
+    },
+    {
+      "vertices": 10,
+      "maximum": 39,
+      "forcing_threshold": 40,
+      "previous_bound": 30,
+      "catalog_sha256": "839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123",
+      "catalog_lines": 274668,
+      "checked_by_degree": {
+        "10": 1637,
+        "11": 3252,
+        "12": 5995
+      },
+      "search_nodes": 35002,
+      "witness_masks": [
+        7,
+        11,
+        19,
+        35,
+        67,
+        131,
+        259,
+        515,
+        13,
+        21,
+        37,
+        69,
+        133,
+        261,
+        517,
+        25,
+        41,
+        73,
+        137,
+        265,
+        521,
+        49,
+        81,
+        145,
+        273,
+        529,
+        97,
+        161,
+        289,
+        545,
+        193,
+        321,
+        577,
+        385,
+        641,
+        769,
+        14,
+        112,
+        896
+      ],
+      "distinct_unions": 48,
+      "numerical_verifiers": [
+        "Python",
+        "C#"
+      ],
+      "wide_verifier": [
+        "n=10 threshold=40 catalog=274668 search_nodes=80887",
+        "degree 10: 1637",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "EXCLUDED"
+      ],
+      "isomorphism_audit": {
+        "vertices": 10,
+        "link_vertices": 9,
+        "counts": {
+          "10": 1637,
+          "11": 3252,
+          "12": 5995
+        },
+        "all_checked": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 5,
+          "4": 11,
+          "5": 25,
+          "6": 63,
+          "7": 148,
+          "8": 345,
+          "9": 771,
+          "10": 1637,
+          "11": 3252,
+          "12": 5995,
+          "13": 10120,
+          "14": 15615,
+          "15": 21933,
+          "16": 27987,
+          "17": 32403,
+          "18": 34040,
+          "19": 32403,
+          "20": 27987,
+          "21": 21933,
+          "22": 15615,
+          "23": 10120,
+          "24": 5995,
+          "25": 3252,
+          "26": 1637,
+          "27": 771,
+          "28": 345,
+          "29": 148,
+          "30": 63,
+          "31": 25,
+          "32": 11,
+          "33": 5,
+          "34": 2,
+          "35": 1,
+          "36": 1
+        },
+        "total_classes": 10884,
+        "verification": "Distinct canonical forms match the exact Burnside count at every eligible edge count."
+      }
+    },
+    {
+      "vertices": 11,
+      "maximum": 48,
+      "forcing_threshold": 49,
+      "previous_bound": 39,
+      "catalog_sha256": "a16f47a95e3e174f4b08042fec95dce8b67712b0e465b5097ffd9334dde2faf8",
+      "catalog_lines": 12005168,
+      "checked_by_degree": {
+        "10": 2769,
+        "11": 6759,
+        "12": 15772,
+        "13": 34663
+      },
+      "high_cutoff": 34,
+      "high_checked": {
+        "34": 6759,
+        "35": 2769,
+        "36": 1103,
+        "37": 428,
+        "38": 165,
+        "39": 66,
+        "40": 26,
+        "41": 11,
+        "42": 5,
+        "43": 2,
+        "44": 1,
+        "45": 1
+      },
+      "search_nodes": 199395715,
+      "witness_masks": [
+        7,
+        11,
+        19,
+        35,
+        67,
+        131,
+        259,
+        515,
+        1027,
+        13,
+        21,
+        37,
+        69,
+        133,
+        261,
+        517,
+        1029,
+        25,
+        41,
+        73,
+        137,
+        265,
+        521,
+        1033,
+        49,
+        81,
+        145,
+        273,
+        529,
+        1041,
+        97,
+        161,
+        289,
+        545,
+        1057,
+        193,
+        321,
+        577,
+        1089,
+        385,
+        641,
+        1153,
+        769,
+        1281,
+        1537,
+        14,
+        112,
+        896
+      ],
+      "distinct_unions": 66,
+      "numerical_verifiers": [
+        "C#"
+      ],
+      "wide_verifier": [
+        "n=11 threshold=49 catalog=12005168 search_nodes=29729 high_phase=True",
+        "degree 34: 6759",
+        "degree 35: 2769",
+        "degree 36: 1103",
+        "degree 37: 428",
+        "degree 38: 165",
+        "degree 39: 66",
+        "degree 40: 26",
+        "degree 41: 11",
+        "degree 42: 5",
+        "degree 43: 2",
+        "degree 44: 1",
+        "degree 45: 1",
+        "EXCLUDED",
+        "n=11 threshold=49 catalog=12005168 search_nodes=199395715 high_phase=False",
+        "degree 10: 2769",
+        "degree 11: 6759",
+        "degree 12: 15772",
+        "degree 13: 34663",
+        "EXCLUDED"
+      ],
+      "isomorphism_audit": {
+        "vertices": 11,
+        "link_vertices": 10,
+        "counts": {
+          "10": 2769,
+          "11": 6759,
+          "12": 15772,
+          "13": 34663
+        },
+        "all_checked": {
+          "9": 1103,
+          "10": 2769,
+          "11": 6759,
+          "12": 15772,
+          "13": 34663,
+          "30": 136433,
+          "31": 71318,
+          "32": 34663,
+          "33": 15772,
+          "34": 6759,
+          "35": 2769,
+          "36": 1103,
+          "37": 428,
+          "38": 165,
+          "39": 66,
+          "40": 26,
+          "41": 11,
+          "42": 5,
+          "43": 2,
+          "44": 1,
+          "45": 1
+        },
+        "total_classes": 59963,
+        "verification": "Distinct canonical forms match the exact Burnside count at every eligible edge count."
+      }
+    }
+  ],
+  "lean": {
+    "DisjointUnionLinks": {
+      "sha256": "7279f05b4156b565e3de0b6665cdb2be6a4bcf91893f34ec8c070014d043cf98",
+      "theorems": [
+        "'DisjointUnionLinks.deletion_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DisjointUnionStar": {
+      "sha256": "a667a3e01e76e15a2b25359f4ab8a73746ccd89dc8741cec43d3b83c2dd7aa89",
+      "theorems": [
+        "'DisjointUnionLinks.star_and_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DisjointUnionDegrees": {
+      "sha256": "8e4e5828c8b6e767b4dc069f6fb0988e3e714e70115db297990833f6531145ea",
+      "theorems": [
+        "'DisjointUnionLinks.deletion_interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "DisjointUnionExtensions": {
+      "sha256": "b306c2df1b8313776ddcccfa1af6d5987d27f952796ec75b7dc0d89bd36e0d90",
+      "theorems": [
+        "'DisjointUnionLinks.deletion_average' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DisjointUnionLinks.twelve_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  }
+}

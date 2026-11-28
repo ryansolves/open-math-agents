@@ -1,0 +1,128 @@
+[
+  {
+    "vertices": 8,
+    "saturated_deletion_extensions": [
+      {
+        "extra": 6,
+        "total": 23,
+        "witness": [
+          193,
+          161,
+          145,
+          137,
+          133,
+          131
+        ],
+        "nodes": 7
+      }
+    ],
+    "upper": 25,
+    "lower": 23
+  },
+  {
+    "vertices": 9,
+    "saturated_deletion_extensions": [
+      {
+        "extra": 7,
+        "total": 30,
+        "witness": [
+          448,
+          321,
+          289,
+          273,
+          265,
+          261,
+          259
+        ],
+        "nodes": 8
+      }
+    ],
+    "upper": 33,
+    "lower": 30
+  },
+  {
+    "vertices": 10,
+    "saturated_deletion_extensions": [
+      {
+        "extra": 9,
+        "total": 39,
+        "witness": [
+          896,
+          769,
+          641,
+          577,
+          545,
+          529,
+          521,
+          517,
+          515
+        ],
+        "nodes": 10
+      },
+      {
+        "extra": 8,
+        "total": 38,
+        "witness": [
+          769,
+          641,
+          577,
+          545,
+          529,
+          521,
+          517,
+          515
+        ],
+        "nodes": 9
+      }
+    ],
+    "upper": 41,
+    "lower": 39
+  },
+  {
+    "vertices": 11,
+    "saturated_deletion_extensions": [
+      {
+        "extra": 9,
+        "total": 48,
+        "witness": [
+          1537,
+          1281,
+          1153,
+          1089,
+          1057,
+          1041,
+          1033,
+          1029,
+          1027
+        ],
+        "nodes": 10
+      }
+    ],
+    "upper": 52,
+    "lower": 48
+  },
+  {
+    "vertices": 12,
+    "saturated_deletion_extensions": [
+      {
+        "extra": 10,
+        "total": 58,
+        "witness": [
+          3584,
+          2561,
+          2305,
+          2177,
+          2113,
+          2081,
+          2065,
+          2057,
+          2053,
+          2051
+        ],
+        "nodes": 11
+      }
+    ],
+    "upper": 61,
+    "lower": 58
+  }
+]
