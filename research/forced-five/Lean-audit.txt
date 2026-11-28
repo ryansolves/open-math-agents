@@ -1,0 +1,9 @@
+work/FiveChainCertificate.lean:31:29: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pathProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SingleThreeCore.path_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleThreeCore.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
