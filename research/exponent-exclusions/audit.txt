@@ -1,0 +1,9 @@
+CoreExponentExclusions.lean  SHA-256 135b04ed19a4b0287809a81fe7301b919ac8e3e6bb94875006a12c61b559d70a
+'UnitaryExponentSieve.exponent_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryExponentSieve.distinct_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitaryExponentTransfer.lean  SHA-256 3c95658662c7b8b26dbbf2a52c91fc5d64c132326b702ef329f28066307d693f
+'UnitaryExponentTransfer.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryExponentTransfer.component_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryExponentTransfer.single_three_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitaryPrimePairs.lean  SHA-256 e2386e464001a1f1dae635b1cdc2a2e3410761084b96f85263ac6fa7ff3088fb
+'UnitaryExponentTransfer.prime_pair_family' depends on axioms: [propext, Classical.choice, Quot.sound]
