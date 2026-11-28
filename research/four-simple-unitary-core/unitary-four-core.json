@@ -1,0 +1,12 @@
+{
+  "prime_cutoff": 4096,
+  "finite_prime_count": 559,
+  "a8_upper": "8058100/7991929",
+  "a8_required": "260/257",
+  "no_11_or_17_square_upper_rounded_up_in_millionths": 1014353,
+  "a_ge_10_required_lower": "208/205",
+  "forced_divisors_of_core": [
+    450241,
+    243049
+  ]
+}
