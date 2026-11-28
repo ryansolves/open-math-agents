@@ -1,0 +1,132 @@
+[
+  {
+    "odd_components": 1,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1,
+      "final_equations": 1
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 2,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1,
+      "final_equations": 3
+    },
+    "frontier": [],
+    "candidates": [
+      {
+        "a": 1,
+        "row": [
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "odd_components": 3,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 4,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 5,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 6,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 1
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 7,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 5
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 8,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 9
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 9,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 17
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 10,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 32
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 11,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 93,
+      "final_equations": 152
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 12,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 615,
+      "final_equations": 3580
+    },
+    "frontier": [],
+    "candidates": []
+  },
+  {
+    "odd_components": 13,
+    "search_limit": 50000,
+    "stats": {
+      "prefixes": 15013,
+      "final_equations": 75342
+    },
+    "frontier": [],
+    "candidates": []
+  }
+]
