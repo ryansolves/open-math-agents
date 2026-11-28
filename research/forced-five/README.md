@@ -24,7 +24,7 @@ For 1 ≤ u ≤ 16 and 0 ≤ v ≤ 10, multiply the three-level bounds for every
 
 For every remaining possible root put x = 2^u 3^v. Its path contribution is at most 1+2/(x−2), and 2/(x−2) ≤ 4/x. Sum these terms over u > 16 or v > 10, using the union bound and the two geometric series. Their sum is at most S = 6/2^16 + 2/3^10. For a finite family of nonnegative terms with sum ≤ S < 1, the product of one plus each term is at most 1/(1−S). Indeed, expanding the geometric series in their sum includes every term in the finite product.
 
-The finite root product divided by 1−S is less than 1.86902, hence less than 187/100. The Lean kernel verifies the comparison with 187/100 and the path induction. An independent rational computation with a cutoff on root size gives an upper bound below 1.86842. Neither calculation assumes the remaining large integers are prime.
+The finite root product divided by 1−S is less than 1.86902, hence less than 187/100. Lean verifies the path decomposition, the bounds on every path, the geometric tails, and the exact rational comparison. An independent rational computation with a cutoff on root size gives an upper bound below 1.86842.
 
 ## Returning to the unitary-perfect equation
 
@@ -40,9 +40,16 @@ For 1 ≤ a ≤ 4, count powers of two in the product equation. Each simple odd 
 
 The assigned step has e = 764 and a odd. Here 41 divides 3^764+1, and 7 divides 41+1. Both primes must occur. The number 13 cannot occur, since 7 would then divide both 13+1 and 41+1. Moreover 5 divides neither 2^a+1 nor 3^764+1. Consequently exactly one simple prime q has 5 dividing q+1, and 25 cannot divide q+1. These restrictions narrow the possible prime sets. The catalog step still requires a single upper bound for a across all remaining numbers.
 
-Run the Python checker with its standard library. The Lean file imports Mathlib and uses the project’s pinned compiler.
+## Checking the proof
+
+[CoreFiveTheorem.lean](CoreFiveTheorem.lean) proves the divisibility theorem directly from the catalog definition of a unitary perfect number. [CoreFiveConclusion.lean](CoreFiveConclusion.lean) proves the finite prime-set inequality. [The axiom audit](Full-Lean-audit.txt) lists the kernel results and the SHA-256 hash of every source.
+
+Use the upstream project's Lean 4.33.1 environment with Mathlib and its compiled reduction modules on the Lean search path. Add the directory containing these eight files to that path. The final module imports the earlier unitary-divisor balance theorem. The upstream dependency chain is recorded in [the catalog reduction](https://github.com/lefttosolve2/open-math-agents/pull/39419).
 
 ~~~sh
 python verify_five_forced.py
-lean FiveChainCertificate.lean
+for module in FiveChainCertificate CoreFiveLegalPaths CoreFiveTails CoreFiveForest CoreFiveBoxes CoreFiveConclusion CoreFiveSmallExp CoreFiveTheorem
+do
+  lean -o "$module.olean" "$module.lean" || exit 1
+done
 ~~~

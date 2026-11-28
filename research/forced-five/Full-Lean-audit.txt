@@ -1,0 +1,19 @@
+FiveChainCertificate.lean  SHA-256 c3df28e666fa130e1c5b765fd2b8ad2deb1474cf3e695e4a322da21e9f9c4544
+'SingleThreeCore.path_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleThreeCore.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveLegalPaths.lean  SHA-256 cb6ed696f83b04ecfd6f79c0cf44f96977d7c2dfb6a44919d06933b38e69e183
+'SingleThreeCore.legal_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveTails.lean  SHA-256 49d33ae2996de173698fd94de9fe5ce8675817b517feebc974df0aa971bf3e1b
+'SingleThreeCore.product_le_geometric_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleThreeCore.outside_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveForest.lean  SHA-256 08c58deb13196047f37eb8a8a6b21ee373d2cf3a9de3a748b15dea1a1918e745
+'SingleThreeCore.extract_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleThreeCore.forest_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveBoxes.lean  SHA-256 295ee0597fd6e7080e358beb4183a7017531dca4362822a863b4ed341aeb58d8
+CoreFiveConclusion.lean  SHA-256 274808fbc8d1429c391486a3d9597d277ea87227ea130766aa49538a5154bda4
+'SingleThreeCore.prime_set_abundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveSmallExp.lean  SHA-256 66201d4797762048bf98ee1b81510af1214bf69d6b6643c15a239a79e260a724
+'SingleThreeCore.card_le_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleThreeCore.small_exponent_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+CoreFiveTheorem.lean  SHA-256 aca9c90f021395b520ad136e3063a1b5d678152b407b2f694cabcc406d61bb48
+'SingleThreeCore.forced_five' depends on axioms: [propext, Classical.choice, Quot.sound]
