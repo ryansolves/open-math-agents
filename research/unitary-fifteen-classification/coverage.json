@@ -1,0 +1,61 @@
+{
+  "odd_prime_count": 15,
+  "fixed_exponents": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "unbounded_tail_begins": 13,
+  "initial_prefixes": 146896883,
+  "initial_intervals": 50603,
+  "unspecified_bases": {
+    "1": 19877,
+    "2": 1431,
+    "0": 29278,
+    "3": 17
+  },
+  "disjoint_scan_ranges": [
+    {
+      "start": 0,
+      "stop": 18000,
+      "distinct_prefixes": 234,
+      "first_pass_nodes": 7754436,
+      "final_intervals": 6,
+      "final_terminal_checks": 91055
+    },
+    {
+      "start": 18000,
+      "stop": 34000,
+      "distinct_prefixes": 646,
+      "first_pass_nodes": 22219970,
+      "final_intervals": 42,
+      "final_terminal_checks": 864861
+    },
+    {
+      "start": 34000,
+      "stop": 50603,
+      "distinct_prefixes": 568,
+      "first_pass_nodes": 22589923,
+      "final_intervals": 32,
+      "final_terminal_checks": 504956
+    }
+  ],
+  "exceptional_prefix": {
+    "index": 8083,
+    "prime_table_limit": 5000000,
+    "sorted_nodes": 9633357,
+    "out_of_order_intervals": 26,
+    "terminal_checks": 269046
+  },
+  "compressed_seed_sha256": "9d5190417f245630f50b373869802922ed190c0e6f1383542291d5723ea576d8",
+  "surviving_candidates": 0,
+  "unresolved_intervals": 0
+}
