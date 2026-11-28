@@ -1,0 +1,50 @@
+[
+  {
+    "k": 3,
+    "boundN": 4,
+    "period": 4,
+    "increment": 4,
+    "firstN": 0,
+    "firstIntervalLength": 1
+  },
+  {
+    "k": 5,
+    "boundN": 24,
+    "period": 24,
+    "increment": 20,
+    "firstN": 5,
+    "firstIntervalLength": 6
+  },
+  {
+    "k": 7,
+    "boundN": 72,
+    "period": 120,
+    "increment": 94,
+    "firstN": 9,
+    "firstIntervalLength": 10
+  },
+  {
+    "k": 9,
+    "boundN": 160,
+    "period": 1680,
+    "increment": 1276,
+    "firstN": 24,
+    "firstIntervalLength": 25
+  },
+  {
+    "k": 11,
+    "boundN": 300,
+    "period": 5040,
+    "increment": 3758,
+    "firstN": 32,
+    "firstIntervalLength": 33
+  },
+  {
+    "k": 13,
+    "boundN": 504,
+    "period": 55440,
+    "increment": 40834,
+    "firstN": 61,
+    "firstIntervalLength": 62
+  }
+]
