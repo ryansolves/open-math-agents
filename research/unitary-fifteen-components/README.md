@@ -1,0 +1,21 @@
+# Fifteen odd prime factors in a unitary perfect multiple of nine
+
+**Finite classification.** Suppose n is a unitary perfect number with exactly 15 distinct odd prime divisors and let e be its exponent of three. Then e cannot be any of 2, 3, …, 12. All other prime bases and all other exponents range without a cutoff. This extends the [earlier classification through fourteen odd primes](https://github.com/ryansolves/open-math-agents/tree/b0e84086acf7cf73a413d025448759f7d6418aee/research/unitary-repeated-three).
+
+A unitary divisor is a divisor coprime to its complementary divisor. Accordingly a full prime-power component Q contributes the factor Q+1 to the sum of the unitary divisors. Unitary perfection means that the product of these shifts equals 2n. With 15 odd primes, n must be even, since otherwise the shift product is divisible by 4 and 2n has only one factor of two. Write the even component as U=2^a.
+
+## Exhausting the remaining fourteen odd components
+
+Fix e. Begin with the component 3^e, whether large or small, and order the other fourteen odd components by increasing numerical value. This accounts for every possibility exactly once before pruning. At each partial list compute the rational number P/D given by the product of (Q+1)/Q over all chosen components, including 3^e. Factor the chosen shifts. Every odd factor they require has to occur in n to at least the accumulated exponent. Distinct prime-power components have distinct bases. Any demand exceeding an already chosen component, or requiring too many different remaining bases, eliminates the branch.
+
+If r odd components remain and the chosen shifts already use b factors of two, then a ≥ b+r−1. Also (2D−P)U>P, since multiplying P/D by (U+1)/U still leaves at least one factor greater than one to reach two. These give a computable lower bound on U.
+
+For a trial minimum x for the remaining odd components, each missing forced prime must supply at least its smallest power ≥x meeting its demand. For the unforced slots take the smallest available prime powers ≥x with different unused bases. If the prime table ends, consecutive integers above the table give lower bounds for the remaining values. Multiplying (Q+1)/Q at these lower bounds and using the lower bound on U gives an upper bound on attainable abundancy. If the product is below two the entire interval starting at x is impossible. This gives a finite upper bound on the next component, since the upper bound tends to (P/D)(1+1/Umin)<2 as x grows. Whenever every remaining base is forced, one can enumerate its powers directly.
+
+With one odd component Q left, put g=2D−P. The exact equation becomes (gU−P)(gQ−P)=2DP. Both left factors are positive integers. Thus U ≤ (P+2DP)/g, and testing each remaining power of two determines Q by one exact division. With two odd components left and a forced prime, the smaller component is either a forced prime power or has its shift built only from two, the forced base and the still-available prime-power factors of chosen components. The program enumerates this superset before applying the last-component formula. Any unresolved interval or candidate prevents the replay from certifying the result.
+
+## Reproduction and scope
+
+Run `python unitary_fifteen.py` with Python 3. Its eleven cases must each end with zero candidates and an empty unresolved frontier. The sieve limits vary by case and the verifier independently tests whether each limit suffices. A second search, which sorts the power of two together with the other components, independently verifies e = 3, 4, 6, 9 and 10. The rest depend on the primary exhaustive search. The two-factor identity and exponent bound were also checked in Lean. [Primary search](unitary_components.py) · [Independent search](unitary_crosscheck.py) · [Recorded results](unitary-fifteen-exponents.json) · [Lean algebra](UnitaryLastPair.lean)
+
+The desk assignment asks for a uniform bound on the exponent of two as the number of odd prime divisors varies. These finite-support exclusions contribute to that assignment. [Official target](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1) · [Subbarao and Warren](https://doi.org/10.4153/CMB-1966-018-4)

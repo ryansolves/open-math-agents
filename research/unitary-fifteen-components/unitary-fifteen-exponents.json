@@ -1,0 +1,194 @@
+{
+  "2": {
+    "exponent": 2,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 6400128,
+      "stats": {
+        "prefixes": 1063327,
+        "final_equations": 2763
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 2
+    }
+  },
+  "3": {
+    "exponent": 3,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 50000,
+      "stats": {
+        "prefixes": 46
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 3
+    },
+    "independent": {
+      "count": 15,
+      "solutions": [],
+      "stats": {
+        "nodes": 102
+      },
+      "fixed_three_exponent": 3
+    }
+  },
+  "4": {
+    "exponent": 4,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 100002,
+      "stats": {
+        "prefixes": 118735,
+        "final_equations": 4867
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 4
+    },
+    "independent": {
+      "count": 15,
+      "solutions": [],
+      "stats": {
+        "nodes": 264648
+      },
+      "fixed_three_exponent": 4
+    }
+  },
+  "5": {
+    "exponent": 5,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 3200064,
+      "stats": {
+        "prefixes": 743547,
+        "final_equations": 99115
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 5
+    }
+  },
+  "6": {
+    "exponent": 6,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 50000,
+      "stats": {
+        "prefixes": 1275,
+        "final_equations": 1645
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 6
+    },
+    "independent": {
+      "count": 15,
+      "solutions": [],
+      "stats": {
+        "nodes": 9729
+      },
+      "fixed_three_exponent": 6
+    }
+  },
+  "7": {
+    "exponent": 7,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 6400128,
+      "stats": {
+        "prefixes": 4730105,
+        "final_equations": 136908
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 7
+    }
+  },
+  "8": {
+    "exponent": 8,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 3200064,
+      "stats": {
+        "prefixes": 1342653,
+        "final_equations": 101160
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 8
+    }
+  },
+  "9": {
+    "exponent": 9,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 50000,
+      "stats": {
+        "prefixes": 40,
+        "final_equations": 8
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 9
+    },
+    "independent": {
+      "count": 15,
+      "solutions": [],
+      "stats": {
+        "nodes": 97
+      },
+      "fixed_three_exponent": 9
+    }
+  },
+  "10": {
+    "exponent": 10,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 50000,
+      "stats": {
+        "prefixes": 1
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 10
+    },
+    "independent": {
+      "count": 15,
+      "solutions": [],
+      "stats": {
+        "nodes": 6
+      },
+      "fixed_three_exponent": 10
+    }
+  },
+  "11": {
+    "exponent": 11,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 1600032,
+      "stats": {
+        "prefixes": 623776,
+        "final_equations": 121139
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 11
+    }
+  },
+  "12": {
+    "exponent": 12,
+    "primary": {
+      "odd_components": 15,
+      "search_limit": 12800256,
+      "stats": {
+        "prefixes": 386590,
+        "final_equations": 10378
+      },
+      "frontier": [],
+      "candidates": [],
+      "fixed_three_exponent": 12
+    }
+  }
+}
