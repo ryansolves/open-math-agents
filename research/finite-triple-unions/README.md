@@ -1,5 +1,17 @@
 # Exact sizes of triple systems with distinct disjoint-pair unions
 
+## Verified finite results
+
+| Points | 9 | 10 | 11 | 12 | 13 |
+|---|---:|---:|---:|---:|---:|
+| Maximum avoiding size | 30 | 39 | 48 | 58 | 70 |
+| First forcing size | 31 | 40 | 49 | 59 | 71 |
+
+[Thirteen-point proof](THIRTEEN.md) · [Twelve-point proof](TWELVE.md) · [Classification on twelve points](TWELVE-SHAPES.md)
+
+The following original calculation established the values through eleven and gave the first twelve-point bounds. Its finite inputs are used in the later proofs.
+
+
 Let $g(n)$ be the largest number of triples on $n$ vertices for which every pair of disjoint triples has a distinct union. The least number of triples that forces a repeated union is $g(n)+1$. For example, on nine vertices 30 triples are possible. Every family of 31 triples contains two different partitions of the same six vertices.
 
 | Vertices | Maximum avoiding size | First forcing size | Minimum-degree link classes |

@@ -1,0 +1,240 @@
+{
+  "vertices": 13,
+  "maximum": 70,
+  "forcing_threshold": 71,
+  "witness": [
+    7,
+    11,
+    19,
+    35,
+    67,
+    131,
+    259,
+    515,
+    1027,
+    2051,
+    4099,
+    13,
+    21,
+    37,
+    69,
+    133,
+    261,
+    517,
+    1029,
+    2053,
+    4101,
+    25,
+    41,
+    73,
+    137,
+    265,
+    521,
+    1033,
+    2057,
+    4105,
+    49,
+    81,
+    145,
+    273,
+    529,
+    1041,
+    2065,
+    4113,
+    97,
+    161,
+    289,
+    545,
+    1057,
+    2081,
+    4129,
+    193,
+    321,
+    577,
+    1089,
+    2113,
+    4161,
+    385,
+    641,
+    1153,
+    2177,
+    4225,
+    769,
+    1281,
+    2305,
+    4353,
+    1537,
+    2561,
+    4609,
+    3073,
+    5121,
+    6145,
+    14,
+    112,
+    896,
+    7168
+  ],
+  "distinct_unions": 150,
+  "base_families": [
+    {
+      "edges": 31,
+      "emitted_families": 19839,
+      "extension_histogram": {
+        "4": 76,
+        "5": 16,
+        "6": 1564,
+        "7": 16873,
+        "8": 1297,
+        "9": 13
+      },
+      "normalized_rows_sha256": "33ca15a64be01e78d24475504cf0741282735aea931d82f18ad81983c964880d",
+      "search": [
+        "n=10 threshold=31 catalog=274668 search_nodes=588378522 high_phase=True",
+        "degree 10: 1637",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "ENUMERATED",
+        "BASE_FAMILIES 19839"
+      ]
+    },
+    {
+      "edges": 32,
+      "emitted_families": 85,
+      "extension_histogram": {
+        "6": 33,
+        "7": 52
+      },
+      "normalized_rows_sha256": "ea0204847016e154b1ca628d43ec74fec1eac0e09de82af852e3c0cad0a6676d",
+      "search": [
+        "n=10 threshold=32 catalog=274668 search_nodes=124945470 high_phase=True",
+        "degree 10: 1637",
+        "degree 11: 3252",
+        "degree 12: 5995",
+        "degree 13: 10120",
+        "degree 14: 15615",
+        "degree 15: 21933",
+        "degree 16: 27987",
+        "degree 17: 32403",
+        "degree 18: 34040",
+        "degree 19: 32403",
+        "degree 20: 27987",
+        "ENUMERATED",
+        "BASE_FAMILIES 85"
+      ]
+    }
+  ],
+  "degree_cap_search": {
+    "vertices": 10,
+    "size": 33,
+    "first": 10,
+    "last": 20,
+    "log": [
+      "n=10 threshold=33 catalog=274668 search_nodes=30482967 high_phase=True",
+      "degree 10: 1637",
+      "degree 11: 3252",
+      "degree 12: 5995",
+      "degree 13: 10120",
+      "degree 14: 15615",
+      "degree 15: 21933",
+      "degree 16: 27987",
+      "degree 17: 32403",
+      "degree 18: 34040",
+      "degree 19: 32403",
+      "degree 20: 27987",
+      "EXCLUDED"
+    ],
+    "verified_classes": 213372,
+    "nodes": 30482967
+  },
+  "link_searches": [
+    {
+      "vertices": 11,
+      "size": 44,
+      "first": 29,
+      "last": 32,
+      "log": [
+        "n=11 threshold=44 catalog=12005168 search_nodes=10346727 high_phase=True",
+        "degree 29: 241577",
+        "degree 30: 136433",
+        "degree 31: 71318",
+        "degree 32: 34663",
+        "EXCLUDED"
+      ],
+      "verified_classes": 483991,
+      "nodes": 10346727
+    },
+    {
+      "vertices": 11,
+      "size": 45,
+      "first": 30,
+      "last": 34,
+      "log": [
+        "n=11 threshold=45 catalog=12005168 search_nodes=3683037 high_phase=True",
+        "degree 30: 136433",
+        "degree 31: 71318",
+        "degree 32: 34663",
+        "degree 33: 15772",
+        "degree 34: 6759",
+        "EXCLUDED"
+      ],
+      "verified_classes": 264945,
+      "nodes": 3683037
+    }
+  ],
+  "profile_checks": [
+    {
+      "n": 11,
+      "excluded": 44,
+      "cap": 28,
+      "degree_profile_counts": {
+        "center link lacks endpoints": 185
+      }
+    },
+    {
+      "n": 11,
+      "excluded": 45,
+      "cap": 29,
+      "degree_profile_counts": {
+        "center link lacks endpoints": 28
+      }
+    },
+    {
+      "n": 12,
+      "excluded": 55,
+      "cap": 20,
+      "degree_profile_counts": {}
+    },
+    {
+      "n": 12,
+      "excluded": 56,
+      "cap": 34,
+      "degree_profile_counts": {
+        "center link lacks endpoints": 17
+      }
+    },
+    {
+      "n": 12,
+      "excluded": 57,
+      "cap": 41,
+      "degree_profile_counts": {
+        "center link lacks endpoints": 3577
+      }
+    },
+    {
+      "n": 13,
+      "excluded": 71,
+      "cap": 66,
+      "degree_profile_counts": {
+        "center link lacks endpoints": 8
+      }
+    }
+  ]
+}
